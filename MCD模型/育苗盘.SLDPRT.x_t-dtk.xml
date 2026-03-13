@@ -1,0 +1,114 @@
+<Log>
+<DtkApiVersion>223</DtkApiVersion>
+<DtkDllVersion>20220617</DtkDllVersion>
+<ProductMode>Psk</ProductMode>
+<InputFormat>SOLIDWORKS</InputFormat>
+<OutputFormat>PARASOLID</OutputFormat>
+<HealingFlag>0</HealingFlag>
+<ConfigFile>D:\NX\ugii\dtkConfig.dtk</ConfigFile>
+<FileName><![CDATA[D:\鸡舍\nx2\育苗盘.SLDPRT]]></FileName>
+<FileVersion>Official version for SolidWorks 2022</FileVersion>
+<OutPutFileName><![CDATA[D:\鸡舍\nx2\育苗盘.SLDPRT.x_t]]></OutPutFileName>
+<OutPutFileSize>11904051</OutPutFileSize>
+<bill_of_materials>
+<component_root><path><![CDATA[D:\鸡舍\nx2\育苗盘.SLDPRT]]></path><type>Part</type><name><![CDATA[育苗盘]]></name><status>dtkNoError</status><size>10044016</size><unit>Millimeters</unit><version></version></component_root>
+</bill_of_materials>
+<components_info>
+<component>
+<path><![CDATA[D:\鸡舍\nx2\育苗盘.SLDPRT]]></path>
+<name><![CDATA[育苗盘]]></name>
+<inventory>
+<entity><count>1</count><type>PK_CLASS_body</type></entity>
+<entity><count>1</count><type>PK_CLASS_shell</type></entity>
+<entity><count>2</count><type>TOTAL</type></entity>
+</inventory>
+</component>
+</components_info>
+<output_files_written>
+<file><path><![CDATA[D:\鸡舍\nx2\育苗盘.SLDPRT.x_t]]></path><size>11904051</size></file>
+</output_files_written>
+<inventory_writer>
+<output_file>
+<path><![CDATA[D:\鸡舍\nx2\育苗盘.SLDPRT.x_t]]></path>
+<inventory>
+<entity><count>1</count><type>12 : BODY</type></entity>
+<entity><count>2</count><type>13 : SHELL</type></entity>
+<entity><count>4864</count><type>14 : FACE</type></entity>
+<entity><count>5286</count><type>15 : LOOP</type></entity>
+<entity><count>10952</count><type>16 : EDGE</type></entity>
+<entity><count>21904</count><type>17 : HALFEDGE</type></entity>
+<entity><count>6176</count><type>18 : VERTEX</type></entity>
+<entity><count>2</count><type>19 : REGION</type></entity>
+<entity><count>6176</count><type>29 : POINT</type></entity>
+<entity><count>864</count><type>50 : PLANE</type></entity>
+<entity><count>80</count><type>52 : CONE</type></entity>
+<entity><count>2160</count><type>51 : CYLINDER</type></entity>
+<entity><count>72</count><type>53 : SPHERE</type></entity>
+<entity><count>336</count><type>61 : PARASURF</type></entity>
+<entity><count>1352</count><type>BLENDING_SURF</type></entity>
+<entity><count>2368</count><type>31 : CIRCLE</type></entity>
+<entity><count>4288</count><type>30 : LINE</type></entity>
+<entity><count>2796</count><type>32 : ELLIPSE</type></entity>
+<entity><count>156</count><type>38 : INTERSECTION</type></entity>
+<entity><count>2688</count><type>137 : SP_CURVE</type></entity>
+<entity><count>34742</count><type>DTK_PUBLICATION</type></entity>
+<entity><count>107265</count><type>TOTAL</type></entity>
+</inventory>
+</output_file>
+</inventory_writer>
+<information>
+<info><message><![CDATA[PsKernel version used:28.0.197]]></message><type><![CDATA[Version]]></type></info>
+<info><message><![CDATA[OK Find Schema : D:\NX\ugii\SWschema\sch_10004.s_t]]></message><type><![CDATA[Schema]]></type></info>
+</information>
+<configuration>
+<path><![CDATA[D:\NX\ugii\dtkConfig.dtk]]></path>
+<section>
+<name><![CDATA[XMT CONF]]></name>
+<config><parameter>WRITE_BODY_ATTRIBUTES</parameter><value>1</value></config>
+</section>
+<section>
+<name><![CDATA[TRANSFORMATION ENTITES]]></name>
+<config><parameter>KEEP_ASSEMBLY</parameter><value>1</value></config>
+<config><parameter>BODY_TO_NURBS</parameter><value>0</value></config>
+<config><parameter>EXPLOSE_GROUP</parameter><value>1</value></config>
+<config><parameter>MERGE_BODIES</parameter><value>0</value></config>
+</section>
+<section>
+<name><![CDATA[FILTRAGE DE DOMAINE]]></name>
+<config><parameter>COURBE_LIM_3D</parameter><value>0</value></config>
+<config><parameter>FILAIRE</parameter><value>0</value></config>
+<config><parameter>FDT</parameter><value>0</value></config>
+<config><parameter>FEATURES</parameter><value>1</value></config>
+<config><parameter>META_PARAMETERS</parameter><value>0</value></config>
+<config><parameter>REFERENTIEL</parameter><value>1</value></config>
+<config><parameter>MESH</parameter><value>1</value></config>
+<config><parameter>RENDER_INFOS</parameter><value>1</value></config>
+<config><parameter>MODEL_DISPLAY</parameter><value>1</value></config>
+<config><parameter>DRAW</parameter><value>0</value></config>
+<config><parameter>CONSTRUCT_SOLIDS</parameter><value>1</value></config>
+</section>
+<section>
+<name><![CDATA[MODIFICATION D'ATTRIBUT]]></name>
+<config><parameter>VISIBILITY</parameter><value>-1</value></config>
+<config><parameter>ASM_VISIBILITY</parameter><value>-1</value></config>
+<config><parameter>FDT_VISIBILITY</parameter><value>-1</value></config>
+</section>
+<section>
+<name><![CDATA[DIALOG BOX]]></name>
+<config><parameter>CHOOSE_AXIS</parameter><value>0</value></config>
+<config><parameter>CHOOSE_IN_CATALOG</parameter><value>-1</value></config>
+<config><parameter>CHOOSE_LAYER_FILTER</parameter><value>0</value></config>
+<config><parameter>CHOOSE_IN_ASSEMBLY_TREE</parameter><value>0</value></config>
+</section>
+<section>
+<name><![CDATA[SCISSION FICHIER]]></name>
+<config><parameter>PAR_SOLIDE</parameter><value>0</value></config>
+<config><parameter>PER_CATALOG</parameter><value>0</value></config>
+</section>
+</configuration>
+<Conversion>
+<Start>  19:53:57</Start>
+<End>  19:53:58</End>
+<Duration>1 sec</Duration>
+</Conversion>
+</Log>
